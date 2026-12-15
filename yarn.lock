@@ -517,18 +517,18 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@jenssimon/eslint-config-base@npm:10.2.19":
-  version: 10.2.19
-  resolution: "@jenssimon/eslint-config-base@npm:10.2.19"
+"@jenssimon/eslint-config-base@npm:10.2.20":
+  version: 10.2.20
+  resolution: "@jenssimon/eslint-config-base@npm:10.2.20"
   dependencies:
     "@eslint-community/eslint-plugin-eslint-comments": "npm:^4.6.0"
     eslint-plugin-promise: "npm:^7.2.1"
     eslint-plugin-sonarjs: "npm:^4.0.0"
-    eslint-plugin-unicorn: "npm:^80.0.0"
+    eslint-plugin-unicorn: "npm:^81.0.0"
   peerDependencies:
     eslint: ">= 9"
     eslint-config-airbnb-extended: ">= 3"
-  checksum: 10c0/288dec8d9d8890026fc2bc4e4de3a34f6c6af6b2f635fa15c80ba18a020136763c758d69697591859c3df023aadacdf83af79b15f6c2bf461c159cbe802537d9
+  checksum: 10c0/72da7edb4de35f10e703be9f8aa972a29fe85781b6bb3773f43400f2f259fe0896258af3bcdd9c1bbc2d804d9982d44a9dea6fcc1551ea6d8f677583428508fe
   languageName: node
   linkType: hard
 
@@ -2619,6 +2619,13 @@ __metadata:
   languageName: node
   linkType: hard
 
+"character-entities-html4@npm:^2.1.0":
+  version: 2.1.0
+  resolution: "character-entities-html4@npm:2.1.0"
+  checksum: 10c0/fe61b553f083400c20c0b0fd65095df30a0b445d960f3bbf271536ae6c3ba676f39cb7af0b4bf2755812f08ab9b88f2feed68f9aebb73bb153f7a115fe5c6e40
+  languageName: node
+  linkType: hard
+
 "character-entities@npm:^2.0.2":
   version: 2.0.2
   resolution: "character-entities@npm:2.0.2"
@@ -3704,14 +3711,15 @@ __metadata:
   languageName: node
   linkType: hard
 
-"eslint-plugin-unicorn@npm:^80.0.0":
-  version: 80.0.0
-  resolution: "eslint-plugin-unicorn@npm:80.0.0"
+"eslint-plugin-unicorn@npm:^81.0.0":
+  version: 81.0.2
+  resolution: "eslint-plugin-unicorn@npm:81.0.2"
   dependencies:
     "@eslint-community/eslint-utils": "npm:^4.10.1"
     "@eslint/css-tree": "npm:^4.1.1"
     browserslist: "npm:^4.29.1"
     change-case: "npm:^5.4.4"
+    character-entities-html4: "npm:^2.1.0"
     ci-info: "npm:^4.4.0"
     core-js-compat: "npm:^3.50.0"
     detect-indent: "npm:^7.0.2"
@@ -3721,6 +3729,7 @@ __metadata:
     identifier-regex: "npm:^1.1.0"
     indent-string: "npm:^5.0.0"
     is-builtin-module: "npm:^5.0.0"
+    minimatch: "npm:^11.0.8"
     parse5: "npm:^8.0.1"
     pluralize: "npm:^8.0.0"
     quote-js-string: "npm:^0.1.0"
@@ -3735,7 +3744,7 @@ __metadata:
   peerDependenciesMeta:
     typescript:
       optional: true
-  checksum: 10c0/fe0f1e8c8209cff4aecb7ea5e16cb57e5ec6fbdf87018dba9bd9321fdcec9d60f622092d73278d2b5aa164df8db71d5b3b97f68b7146235418a97147f986d158
+  checksum: 10c0/bd176896ea9617bebf0c0be2e51ab51fc07f16282b0b05cb5ddb0976b83705872fbb527e0e5e5af8eebcc945f9befd057f1584904729467c0ff8c27bc9ccc97e
   languageName: node
   linkType: hard
 
@@ -5891,6 +5900,16 @@ __metadata:
   languageName: node
   linkType: hard
 
+"minimatch@npm:^11.0.8":
+  version: 11.0.13
+  resolution: "minimatch@npm:11.0.13"
+  dependencies:
+    "@isaacs/nonrecursive-glob-match": "npm:^1.1.0"
+    brace-expansion: "npm:^5.0.12"
+  checksum: 10c0/4f6e8c5f2a0832c24827452e30006566542ee799146badf286fb15981ba2569d215c42cf975514730b93328a13a172c24d1a6362af3ae09244899efc6edfe308
+  languageName: node
+  linkType: hard
+
 "minimatch@npm:^3.1.2":
   version: 3.1.5
   resolution: "minimatch@npm:3.1.5"
@@ -6894,6 +6913,17 @@ __metadata:
   languageName: node
   linkType: hard
 
+"postcss@npm:^8.5.35":
+  version: 8.5.35
+  resolution: "postcss@npm:8.5.35"
+  dependencies:
+    nanoid: "npm:^3.3.20"
+    picocolors: "npm:^1.1.1"
+    source-map-js: "npm:^1.3.0"
+  checksum: 10c0/18ccb23e09799740b784e8ed2d17c0a925f5f200b333da39527b6d97ffeac062eff782215c4421f38cfa7b9d1bc7fbe3e9a7a4f211429e62dd6b3b245d95f70a
+  languageName: node
+  linkType: hard
+
 "prelude-ls@npm:^1.2.1":
   version: 1.2.1
   resolution: "prelude-ls@npm:1.2.1"
@@ -6950,7 +6980,7 @@ __metadata:
   resolution: "promise-loading-spinner@workspace:."
   dependencies:
     "@eslint/js": "npm:^10.0.0"
-    "@jenssimon/eslint-config-base": "npm:10.2.19"
+    "@jenssimon/eslint-config-base": "npm:10.2.20"
     "@preact/signals-core": "npm:^1.6.0"
     "@types/node": "npm:26.6.12"
     "@typescript/native": "npm:typescript@^7.0.2"
@@ -7669,7 +7699,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"source-map-js@npm:^1.2.4":
+"source-map-js@npm:^1.2.4, source-map-js@npm:^1.3.0":
   version: 1.3.0
   resolution: "source-map-js@npm:1.3.0"
   checksum: 10c0/c74634dba914a96d6da21a7adb0a9830f5c42d23e9f63ab7d07d13c1668ea152544ae5ea84de0b111e8c7f1830beb6293587c5649c7e896cb06743b23aba4545
@@ -8689,14 +8719,14 @@ __metadata:
   linkType: hard
 
 "vite@npm:^8.0.0":
-  version: 8.4.2
-  resolution: "vite@npm:8.4.2"
+  version: 8.4.3
+  resolution: "vite@npm:8.4.3"
   dependencies:
     fsevents: "npm:~2.3.3"
     lightningcss: "npm:^1.33.0"
     napi-windows-process-start-time: "npm:^0.1.0"
     picomatch: "npm:^4.0.7"
-    postcss: "npm:^8.5.34"
+    postcss: "npm:^8.5.35"
     rolldown: "npm:~1.4.0"
     tinyglobby: "npm:^0.2.17"
   peerDependencies:
@@ -8744,7 +8774,7 @@ __metadata:
       optional: true
   bin:
     vite: bin/vite.js
-  checksum: 10c0/9611054ef118f9dc8ff1799ed3a3fe596620d2b7c976bd3df4ba6ea2ae88c4a3ff4fa1f15e4b6b520a04893101c231152a8eec85c8584d14300cb760ace669a0
+  checksum: 10c0/7e0c7b1e83d0389c26e00b24f68c1c368f3cc3913c29027eee030a1f79e29f134893c7acfe8acefb24c559585f1d6fb22f1858a2b84d0749b272e0b97f3774c8
   languageName: node
   linkType: hard
 
